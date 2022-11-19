@@ -2,7 +2,7 @@ Welcome to the cooperative-perception-core wiki!
 
 # Setting up your development environment
 
-We develop this project on Linux (Ubuntu and Fedora) using Visual Studio Code (VS Code) and development containers (devcontainers). You are of course free to develop using any environment you want as long as the code you produce meets our conventions and standards. Note, however, that we will not track any configurations besides those for VS Code, devcontainers, or configurations common to all environments.
+We develop this project on Linux (Ubuntu and Fedora) using Visual Studio Code (VS Code) and development containers (devcontainers). This development environment is also working on Mac OS X with Apple Silicon. You are of course free to develop using any environment you want as long as the code you produce meets our conventions and standards. Note, however, that we will not track any configurations besides those for VS Code, devcontainers, or configurations common to all environments.
 
 ## Installing Docker or Podman
 
